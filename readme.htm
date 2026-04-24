@@ -1,0 +1,40 @@
+# WinCleaner 🧹
+
+Limpador automático de arquivos para **Windows 10 e 11 64-bit**.
+
+## Requisitos
+
+- Python 3.8 ou superior
+- Windows 10 ou Windows 11 — 64-bit
+- Recomendado: executar como Administrador
+
+## Como usar
+
+```bash
+python cleaner.py
+```
+
+## O que é limpo
+
+| Opção | Descrição |
+|-------|-----------|
+| 1 | `%TEMP%` — pasta de temporários do usuário |
+| 2 | `C:\Windows\Temp` — temporários do sistema |
+| 3 | `C:\Windows\Prefetch` — arquivos de pré-carregamento |
+| 4 | Lixeira |
+| 5 | Caches do Chrome, Edge e Firefox |
+| 6 | Limpeza completa (todos acima) |
+
+## Gerar .exe (opcional)
+
+```bash
+pip install pyinstaller
+pyinstaller --onefile --uac-admin cleaner.py
+```
+
+O executável ficará em `dist/cleaner.exe`.
+
+## ⚠️ Compatibilidade
+
+Este programa **só funciona corretamente no Windows 10 e 11 64-bit**.  
+Sistemas operacionais diferentes (Linux, macOS, Windows 7/8/32-bit) são bloqueados na inicialização.
